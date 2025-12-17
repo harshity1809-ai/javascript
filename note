@@ -1,0 +1,31 @@
+1) in case of "var" we can redectlaeratioin and reassignment support hosting 
+
+2) in case of "let" redeclaration can not be done and reassignment don't support hosting
+
+3) in case of "const" we can not redectlaeratioin and reassignment don't support hosting
+
+4) there are 10 data type
+
+5) there are 6 type of mathametical operation (+ , -, *, /, %, **)
+
+Array data type:
+1) It come in catogry of non primitive data type
+2) Differtent data type
+3) Orderd and contiguous memory elongation allocation
+4) Indexing 
+5) Dynamic in size/length
+6) Mutable data type
+
+STRING (9.JS)
+
+1) String data type
+2) String is a group of character---> number, symbol, alph
+3) primitive data type 
+4) order and conigous memmory elongation alloctiion
+
+OBJECT
+1) no primitive data type
+2) collection of key-value pair
+3) key--> str, value--> any thing
+4) mutabel
+5) key is always unique
